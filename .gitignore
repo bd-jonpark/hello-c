@@ -1,0 +1,7 @@
+# Build artifacts
+hello-c
+*.o
+
+# Coverity
+idir/
+output/
